@@ -1,0 +1,92 @@
+[
+  {
+    "id": "SUP-01",
+    "name": "Ana Fabrika",
+    "type": "manufacturer",
+    "category": "PVC Profil",
+    "contact": {
+      "phone": "0332 555 1234",
+      "email": "siparis@anafabrika.com",
+      "address": "Konya OSB 1. Cad. No:15",
+      "contactPerson": "Mehmet Bey"
+    },
+    "leadTimeDays": 7,
+    "rating": 4.8,
+    "notes": "Ana tedarikçi, acil siparişlerde öncelik"
+  },
+  {
+    "id": "SUP-02",
+    "name": "Profil A.Ş.",
+    "type": "manufacturer",
+    "category": "Cam Balkon Profil",
+    "contact": {
+      "phone": "0212 444 5678",
+      "email": "satis@profilas.com",
+      "address": "İstanbul Dudullu OSB",
+      "contactPerson": "Ali Bey"
+    },
+    "leadTimeDays": 10,
+    "rating": 4.5,
+    "notes": "Cam balkon sistemleri için"
+  },
+  {
+    "id": "SUP-03",
+    "name": "Cam San.",
+    "type": "manufacturer",
+    "category": "Cam",
+    "contact": {
+      "phone": "0232 333 9012",
+      "email": "info@camsan.com",
+      "address": "İzmir Atatürk OSB",
+      "contactPerson": "Hasan Bey"
+    },
+    "leadTimeDays": 5,
+    "rating": 4.6,
+    "notes": "Cam tedarikçisi"
+  },
+  {
+    "id": "SUP-04",
+    "name": "Aksesuar Ltd.",
+    "type": "manufacturer",
+    "category": "Aksesuar",
+    "contact": {
+      "phone": "0312 222 3456",
+      "email": "siparis@aksesuarltd.com",
+      "address": "Ankara Sincan OSB",
+      "contactPerson": "Veli Bey"
+    },
+    "leadTimeDays": 3,
+    "rating": 4.4,
+    "notes": "Menteşe, kilit, kol"
+  },
+  {
+    "id": "SUP-05",
+    "name": "Konya Bayisi",
+    "type": "dealer",
+    "category": "PVC Profil",
+    "contact": {
+      "phone": "0332 666 7890",
+      "email": "info@konyabayisi.com",
+      "address": "Konya Selçuklu",
+      "contactPerson": "Ahmet Bey"
+    },
+    "leadTimeDays": 1,
+    "rating": 4.2,
+    "notes": "Acil ihtiyaçlar için komşu bayi"
+  },
+  {
+    "id": "SUP-06",
+    "name": "Ankara Bayisi",
+    "type": "dealer",
+    "category": "PVC Profil",
+    "contact": {
+      "phone": "0312 777 1234",
+      "email": "info@ankarabayisi.com",
+      "address": "Ankara Ostim",
+      "contactPerson": "Mustafa Bey"
+    },
+    "leadTimeDays": 2,
+    "rating": 4.0,
+    "notes": "Ankara bölgesi acil tedarik"
+  }
+]

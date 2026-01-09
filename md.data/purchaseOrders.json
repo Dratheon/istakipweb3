@@ -1,0 +1,168 @@
+[
+  {
+    "id": "PO-2601-001",
+    "supplierId": "SUP-01",
+    "supplierName": "Ana Fabrika",
+    "status": "delivered",
+    "createdAt": "2026-01-02T10:00:00",
+    "sentAt": "2026-01-02T14:30:00",
+    "expectedDate": "2026-01-09",
+    "completedAt": "2026-01-08T16:00:00",
+    "items": [
+      {
+        "id": "POI-001",
+        "productCode": "18300",
+        "colorCode": "3",
+        "productName": "Carisma Kasa Beyaz",
+        "quantity": 100,
+        "receivedQty": 100,
+        "unit": "boy",
+        "unitCost": 850,
+        "totalCost": 85000
+      },
+      {
+        "id": "POI-002",
+        "productCode": "18301",
+        "colorCode": "3",
+        "productName": "Carisma Kanat Beyaz",
+        "quantity": 80,
+        "receivedQty": 80,
+        "unit": "boy",
+        "unitCost": 920,
+        "totalCost": 73600
+      }
+    ],
+    "deliveries": [
+      {
+        "id": "DEL-001",
+        "date": "2026-01-08",
+        "items": [
+          { "productCode": "18300", "colorCode": "3", "quantity": 100 },
+          { "productCode": "18301", "colorCode": "3", "quantity": 80 }
+        ],
+        "note": "Tam teslimat",
+        "receivedBy": "Mehmet"
+      }
+    ],
+    "totalAmount": 158600,
+    "notes": "Ocak ayı rutin sipariş",
+    "createdBy": "Ahmet",
+    "relatedJobs": []
+  },
+  {
+    "id": "PO-2601-002",
+    "supplierId": "SUP-02",
+    "supplierName": "Profil A.Ş.",
+    "status": "partial",
+    "createdAt": "2026-01-05T09:00:00",
+    "sentAt": "2026-01-05T11:00:00",
+    "expectedDate": "2026-01-15",
+    "completedAt": null,
+    "items": [
+      {
+        "id": "POI-003",
+        "productCode": "20100",
+        "colorCode": "3",
+        "productName": "Cam Balkon Profil Beyaz",
+        "quantity": 80,
+        "receivedQty": 50,
+        "unit": "boy",
+        "unitCost": 1200,
+        "totalCost": 96000
+      },
+      {
+        "id": "POI-004",
+        "productCode": "20100",
+        "colorCode": "3072",
+        "productName": "Cam Balkon Profil Antrasit",
+        "quantity": 40,
+        "receivedQty": 0,
+        "unit": "boy",
+        "unitCost": 1350,
+        "totalCost": 54000
+      }
+    ],
+    "deliveries": [
+      {
+        "id": "DEL-002",
+        "date": "2026-01-10",
+        "items": [
+          { "productCode": "20100", "colorCode": "3", "quantity": 50 }
+        ],
+        "note": "Kısmi teslimat - Antrasit hala üretimde",
+        "receivedBy": "Ali"
+      }
+    ],
+    "totalAmount": 150000,
+    "notes": "Cam balkon projeleri için",
+    "createdBy": "Mehmet",
+    "relatedJobs": ["JOB-AD3B92FE"]
+  },
+  {
+    "id": "PO-2601-003",
+    "supplierId": "SUP-04",
+    "supplierName": "Aksesuar Ltd.",
+    "status": "sent",
+    "createdAt": "2026-01-08T14:00:00",
+    "sentAt": "2026-01-08T15:30:00",
+    "expectedDate": "2026-01-11",
+    "completedAt": null,
+    "items": [
+      {
+        "id": "POI-005",
+        "productCode": "40001",
+        "colorCode": "0",
+        "productName": "Menteşe Soft-Close",
+        "quantity": 200,
+        "receivedQty": 0,
+        "unit": "adet",
+        "unitCost": 45,
+        "totalCost": 9000
+      },
+      {
+        "id": "POI-006",
+        "productCode": "40002",
+        "colorCode": "0",
+        "productName": "Kilit Mekanizması",
+        "quantity": 100,
+        "receivedQty": 0,
+        "unit": "adet",
+        "unitCost": 85,
+        "totalCost": 8500
+      }
+    ],
+    "deliveries": [],
+    "totalAmount": 17500,
+    "notes": "Aksesuar stok takviyesi",
+    "createdBy": "Veli",
+    "relatedJobs": []
+  },
+  {
+    "id": "PO-2601-004",
+    "supplierId": "SUP-01",
+    "supplierName": "Ana Fabrika",
+    "status": "draft",
+    "createdAt": "2026-01-09T08:00:00",
+    "sentAt": null,
+    "expectedDate": null,
+    "completedAt": null,
+    "items": [
+      {
+        "id": "POI-007",
+        "productCode": "18300",
+        "colorCode": "3072",
+        "productName": "Carisma Kasa Antrasit",
+        "quantity": 60,
+        "receivedQty": 0,
+        "unit": "boy",
+        "unitCost": 950,
+        "totalCost": 57000
+      }
+    ],
+    "deliveries": [],
+    "totalAmount": 57000,
+    "notes": "Antrasit stok azaldı",
+    "createdBy": "Ahmet",
+    "relatedJobs": []
+  }
+]

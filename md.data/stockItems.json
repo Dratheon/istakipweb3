@@ -1,0 +1,18 @@
+[
+  {
+    "id": "STK-CA29BA2B",
+    "productCode": "18300",
+    "colorCode": "3",
+    "name": "CARİSMA KASA BEYAZ",
+    "colorName": "3",
+    "unit": "boy",
+    "supplierId": "SUP-TEMP-1767978203850",
+    "supplierName": "EGE PROFİL",
+    "onHand": 0,
+    "reserved": 0,
+    "critical": 20.0,
+    "unitCost": 0.0,
+    "notes": "",
+    "lastUpdated": "2026-01-09"
+  }
+]
